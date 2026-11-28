@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run: The Great Gobble Escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1a0f2e; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  canvas { width: 100%; height: 100%; display: block; image-rendering: pixelated; image-rendering: crisp-edges; background: #2a1745; }
+  #probe { position: absolute; left: -9999px; top: 0; width: 1px; height: 1px; overflow: hidden; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Turkey Run: The Great Gobble Escape — a turkey escapes the farmer across the farmyard, the barn and the kitchen to the forest gate"></canvas>
+  <div id="probe"><span id="selftest"></span><span id="autopilot-result"></span><span id="shot-info"></span></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
